@@ -18,9 +18,15 @@
     <File Path="../../../Directory.Packages.props" />
     <File Path="../../../global.json" />
   </Folder>
-  <Folder Name="/src/">
-    <Project Path="Inventory.Application/Inventory.Core.Application.csproj" />
-    <Project Path="Inventory.Domain/Inventory.Core.Domain.csproj" />
-    <Project Path="Inventory.Infrastructure/Inventory.Core.Infrastructure.csproj" />
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/">
+    <Project Path="Core/Inventory.Core.Application/Inventory.Core.Application.csproj" />
+    <Project Path="Core/Inventory.Core.Domain/Inventory.Core.Domain.csproj" />
+    <Project Path="Core/Inventory.Core.Infrastructure/Inventory.Core.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Reservations/">
+    <Project Path="Reservations/Inventory.Reservations.Application/Inventory.Reservations.Application.csproj" Id="37b5e7ff-a7b7-4b46-a168-fe55ae2332fb" />
+    <Project Path="Reservations/Inventory.Reservations.Domain/Inventory.Reservations.Domain.csproj" Id="65801aff-e83c-44b1-b074-b3953d2b8b22" />
+    <Project Path="Reservations/Inventory.Reservations.Infrastructure/Inventory.Reservations.Infrastructure.csproj" Id="5107d538-d973-4f0b-b572-b6008533e751" />
   </Folder>
 </Solution>

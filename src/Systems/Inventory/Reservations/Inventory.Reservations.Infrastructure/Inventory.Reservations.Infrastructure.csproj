@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\Inventory.Core.Infrastructure\Inventory.Core.Infrastructure.csproj" />
+    <ProjectReference Include="..\Inventory.Reservations.Application\Inventory.Reservations.Application.csproj" />
+    <ProjectReference Include="..\Inventory.Reservations.Domain\Inventory.Reservations.Domain.csproj" />
+  </ItemGroup>
+</Project>
