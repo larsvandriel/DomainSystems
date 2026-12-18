@@ -1,2 +1,66 @@
 <Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Common/" />
+  <Folder Name="/src/Common/Caching/">
+    <Project Path="src/Common/Caching/Common.Caching/Common.Caching.csproj" />
+  </Folder>
+  <Folder Name="/src/Common/Collections/">
+    <Project Path="src/Common/Collections/Common.Registry/Common.Registry.csproj" />
+  </Folder>
+  <Folder Name="/src/Common/Foundation/">
+    <Project Path="src/Common/Foundation/Common.Optional/Common.Optional.csproj" />
+  </Folder>
+  <Folder Name="/src/Common/Messaging/">
+    <Project Path="src/Common/Messaging/Common.Messaging.Abstractions/Common.Messaging.Abstractions.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Async/Common.Messaging.Async.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Inbox.Contracts/Common.Messaging.Inbox.Contracts.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Inbox.EntityFrameworkCore/Common.Messaging.Inbox.EntityFrameworkCore.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Inbox/Common.Messaging.Inbox.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Integration.Contracts/Common.Messaging.Integration.Contracts.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Outbox.Contracts/Common.Messaging.Outbox.Contracts.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Outbox.EntityFrameworkCore/Common.Messaging.Outbox.EntityFrameworkCore.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Outbox/Common.Messaging.Outbox.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Sync/Common.Messaging.Sync.csproj" />
+    <Project Path="src/Common/Messaging/Common.Messaging.Transactional/Common.Messaging.Transactional.csproj" />
+  </Folder>
+  <Folder Name="/src/Common/Pagination/">
+    <Project Path="src/Common/Pagination/Common.Pagination/Common.Pagination.csproj" />
+  </Folder>
+  <Folder Name="/src/Common/Persistence/">
+    <Project Path="src/Common/Persistence/Common.Persistence.Concurrency/Common.Persistence.Concurrency.csproj" />
+    <Project Path="src/Common/Persistence/Common.Persistence.EntityFrameworkCore.SqlServer/Common.Persistence.EntityFrameworkCore.SqlServer.csproj" />
+    <Project Path="src/Common/Persistence/Common.Persistence.EntityFrameworkCore/Common.Persistence.EntityFrameworkCore.csproj" />
+    <Project Path="src/Common/Persistence/Common.Persistence.Resilience.SqlServer/Common.Persistence.Resilience.SqlServer.csproj" />
+    <Project Path="src/Common/Persistence/Common.Persistence.Resilience/Common.Persistence.Resilience.csproj" />
+    <Project Path="src/Common/Persistence/Common.Persistence.Transactions/Common.Persistence.Transactions.csproj" />
+  </Folder>
+  <Folder Name="/src/Common/Resilience/">
+    <Project Path="src/Common/Resilience/Common.Resilience.SqlServer/Common.Resilience.SqlServer.csproj" />
+    <Project Path="src/Common/Resilience/Common.Resilience/Common.Resilience.csproj" />
+  </Folder>
+  <Folder Name="/src/Common/Results/">
+    <Project Path="src/Common/Results/Common.Results.AspNetCore/Common.Results.AspNetCore.csproj" />
+    <Project Path="src/Common/Results/Common.Results/Common.Results.csproj" />
+  </Folder>
+  <Folder Name="/src/Systems/" />
+  <Folder Name="/src/Systems/Inventory/" />
+  <Folder Name="/src/Systems/Inventory/Core/">
+    <Project Path="src/Systems/Inventory/Core/Inventory.Core.Application/Inventory.Core.Application.csproj" />
+    <Project Path="src/Systems/Inventory/Core/Inventory.Core.Domain/Inventory.Core.Domain.csproj" />
+    <Project Path="src/Systems/Inventory/Core/Inventory.Core.Infrastructure/Inventory.Core.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Systems/Inventory/Reservations/">
+    <Project Path="src/Systems/Inventory/Reservations/Inventory.Reservations.Application/Inventory.Reservations.Application.csproj" />
+    <Project Path="src/Systems/Inventory/Reservations/Inventory.Reservations.Domain/Inventory.Reservations.Domain.csproj" />
+    <Project Path="src/Systems/Inventory/Reservations/Inventory.Reservations.Infrastructure/Inventory.Reservations.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tst/" />
 </Solution>
