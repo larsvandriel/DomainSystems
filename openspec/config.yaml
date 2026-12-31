@@ -1,0 +1,52 @@
+schema: spec-driven
+
+context: |
+  Write artifacts in English. Preserve established domain terminology and identifiers.
+  Follow AGENTS.md for authorization, review checkpoints and verification.
+  Consult docs/architecture/overview.md and relevant accepted ADRs in docs/adr/.
+  Keep Common independent of business knowledge. Each domain owns its rules and invariants.
+  Keep Inventory Core usable without extensions. Preserve explicit module prerequisites.
+  Distinguish approved requirements from observed behavior, assumptions and future ideas.
+  Raise material conflicts or uncertainties before relying on a disputed interpretation.
+
+rules:
+  proposal:
+    - Explain the problem, intended outcome, scope and exclusions.
+    - Identify affected capabilities, consumers, contracts and compatibility risks.
+    - Flag material architectural impact and unresolved decisions.
+    - Review relevant active records under docs/technical-debt/ and recheck their evidence.
+    - When relevant debt exists, include a "Known debt" section with IDs, impact and proposed handling.
+    - Distinguish proposed remediation from work explicitly included in scope.
+
+  specs:
+    - Describe observable behavior and guarantees using the owning domain's terminology.
+    - Express affected business rules and invariants through testable requirements and scenarios.
+    - Cover relevant boundary conditions, failure outcomes and consistency guarantees.
+    - Avoid prescribing implementation details unless they are part of the required contract.
+
+  design:
+    - Explain material decisions, alternatives, trade-offs and compatibility implications.
+    - Assess ownership, dependency direction and module optionality where affected.
+    - For operations spanning modules, explain required timing, consistency and failure handling.
+    - Address relevant debt, risks and verification needs. Identify decisions that warrant an ADR.
+
+  tasks:
+    - Break work into small, reviewable steps traceable to the applicable requirements.
+    - Include checks for affected guarantees and automated regression tests where applicable.
+    - Include affected documentation and authorized debt record updates or archival.
+
+operations:
+  apply:
+    guidance:
+      - Confirm that explicit implementation authorization covers the work and validate the change before implementation.
+      - Respect agreed responsibilities, review checkpoints and existing work.
+      - Obtain renewed approval for scope expansion, new architectural decisions or material deviations.
+      - Verify affected behavior and report failures, missing checks and limitations.
+
+  archive:
+    guidance:
+      - Require explicit authorization for specification synchronization and archiving. Honor prior authorization within scope.
+      - Review implementation against approved artifacts using OpenSpec Verify or an equivalent manual review.
+      - Check technical verification results, affected documentation and authorized debt updates.
+      - Resolve introduced failures and unmet requirements or obtain approval for a scope revision.
+      - Obtain informed owner acceptance of outstanding verification limitations and validate final artifacts before archiving.
