@@ -108,6 +108,16 @@ limited maintenance that preserves established behavior can proceed without an
 OpenSpec change. A small bugfix may qualify if the expected behavior is clear.
 Clarify uncertain requirements before implementing a change.
 
+### Branching
+
+Start independent work on a temporary branch from `development`. Integrate
+reviewed changes through pull requests into `development`, then promote a
+verified, stable baseline to `main` through a separate pull request. This
+workflow also applies to documentation and direct maintenance.
+
+See the [branching strategy](docs/development/branching.md) for branch names,
+dependent work, experiments and integration rules.
+
 ### OpenSpec
 
 Use the `spec-driven` schema for new or changed requirements, significant

@@ -102,14 +102,38 @@ same authorization and verification principles to direct maintenance.
    proposal, specification or design alone is insufficient. Support manual,
    agent-led and collaborative work. Leave owner-assigned work to the owner.
 4. **Complete.** Obtain explicit authorization before synchronizing main
-   specifications and before archiving. Git operations that change repository
-   state require separate authorization.
+   specifications and before archiving. Apply the Git permissions below
+   independently of OpenSpec approvals.
 
 Honor advance authorization for multiple phases without repeated confirmation.
 Decide routine details within scope. Obtain renewed approval before expanding
 scope, making structural or architectural changes outside that authorization,
 adopting material trade-offs or deviating significantly from approved artifacts.
 Revise affected plans within authorization when the original objective still applies.
+
+## Version control and branching
+
+Follow the [branching strategy](docs/development/branching.md). Check the active
+branch, staged, unstaged and untracked changes before switching or creating a
+branch. Stop and report uncertainty about isolation, local work or divergence.
+
+- You may inspect Git state and history and fetch without pruning. When needed,
+  fast-forward a clean local `development` or `main` only from its verified
+  counterpart on `origin` using `--ff-only`. Check for local commits first.
+- Within authorized work requiring edits, use a suitable temporary branch.
+  You may create or switch to one within scope. Report its name, base, intended
+  target and the reason for any departure from the default `development` base.
+- Require explicit authorization for staging, committing, pushing, opening pull
+  requests, merging and deleting branches locally or remotely. Commit approval
+  covers staging the approved changes. Check the branch and staged diff before
+  committing and the destination before pushing. Use pull requests for all
+  integration into `development` and `main`.
+- Other state changes require explicit authorization, including stashing,
+  discarding or moving work, cherry-picking, rebasing, resetting, rewriting
+  history, force-pushing, pruning and managing permanent branches.
+
+Honor narrower task restrictions and review checkpoints. Authorization for one
+operation covers subsequent operations only when explicitly included.
 
 ## Technical debt
 
